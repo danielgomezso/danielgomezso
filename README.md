@@ -1,125 +1,131 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Daniel%20G%C3%B3mez&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desarrollador%20%26%20Estudiante%20de%20Inform%C3%A1tica%20Empresarial&descAlignY=60&descSize=18" width="100%" alt="Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Daniel%20G%C3%B3mez&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20and%20Business%20Informatics%20Student&descAlignY=60&descSize=18" width="100%" alt="Banner" />
 
 <a href="https://github.com/danielgomezso">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=00D4FF&center=true&vCenter=true&width=650&lines=Hola%2C+soy+Daniel+%F0%9F%91%8B;Estudiante+de+Inform%C3%A1tica+Empresarial+en+la+UCR;Me+apasionan+los+retos+tecnol%C3%B3gicos;Siempre+aprendiendo+y+construyendo" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=00D4FF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Daniel+%F0%9F%91%8B;Business+Informatics+student+at+UCR;I+love+tackling+new+tech+challenges;Always+learning+and+building" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<a href="https://danielgomezso.github.io/portafolio/"><img src="https://img.shields.io/badge/Portafolio-0f2027?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portafolio" /></a>
+<a href="https://danielgomezso.github.io/portafolio/"><img src="https://img.shields.io/badge/Portfolio-0f2027?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/daniel-g%C3%B3mez-solano-5b06773b4/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:danielgomez07u@gmail.com"><img src="https://img.shields.io/badge/Correo-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo" /></a>
+<a href="mailto:danielgomez07u@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://wa.me/50661415963"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
 
 </div>
 
 ---
 
-## 👨‍💻 Sobre mí
+## 👨‍💻 About me
 
-Soy estudiante de Informática Empresarial en la Universidad de Costa Rica. Me destaco por mi capacidad para resolver problemas, liderar y trabajar en equipo. Me apasiona enfrentar nuevos retos tecnológicos y me esfuerzo por ofrecer resultados de la más alta calidad.
+I'm a Business Informatics student at the University of Costa Rica. I stand out for my problem-solving skills, leadership and teamwork. I love tackling new technology challenges and I work hard to deliver the highest quality results.
 
-Aspiro a integrarme a un entorno dinámico donde pueda aportar mis conocimientos, optimizar procesos, guiar a otros y seguir creciendo profesionalmente.
+I aim to join a dynamic environment where I can contribute my knowledge, optimize processes, guide others and keep growing professionally.
 
 <div align="center">
 
-![Proactivo](https://img.shields.io/badge/Proactivo-203a43?style=flat-square)
-![Comunicación asertiva](https://img.shields.io/badge/Comunicaci%C3%B3n%20asertiva-203a43?style=flat-square)
-![Responsable](https://img.shields.io/badge/Responsable-203a43?style=flat-square)
-![Liderazgo](https://img.shields.io/badge/Liderazgo-203a43?style=flat-square)
+![Proactive](https://img.shields.io/badge/Proactive-203a43?style=flat-square)
+![Assertive communication](https://img.shields.io/badge/Assertive%20communication-203a43?style=flat-square)
+![Responsible](https://img.shields.io/badge/Responsible-203a43?style=flat-square)
+![Leadership](https://img.shields.io/badge/Leadership-203a43?style=flat-square)
 
 </div>
 
 ---
 
-## 🛠️ Tecnologías
+## 🛠️ Technologies
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,python,html,css,js,spring,mysql,mongodb,linux,ubuntu&perline=10" alt="Tecnologías" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="48" height="48" alt="Java" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="48" height="48" alt="Python" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="48" height="48" alt="HTML5" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="48" height="48" alt="CSS3" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="48" height="48" alt="JavaScript" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="48" height="48" alt="TypeScript" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="48" height="48" alt="Node.js" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angular/angular-original.svg" width="48" height="48" alt="Angular" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" width="48" height="48" alt="Spring" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="48" height="48" alt="MySQL" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" width="48" height="48" alt="Oracle" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" width="48" height="48" alt="Azure" />
 
 </div>
 
-**Herramientas y especialidades**
+**Tools and specialties**
 
-- Paquete Office avanzado
-- Integración de IA
-- Principios de ciberseguridad
+- Advanced Office suite
+- AI integration
+- Cybersecurity principles
 
-**Idiomas**
+**Languages**
 
-- Español nativo
-- Inglés intermedio B1
+- Spanish (native)
+- English (intermediate B1)
 
 ---
 
-## 🎓 Educación
+## 🎓 Education
 
-**Bachillerato en Informática Empresarial** en la Universidad de Costa Rica
+**Bachelor's Degree in Business Informatics** at the University of Costa Rica
 
 - Java
-- Redes de computadoras con Cisco y Ubuntu
-- Bases de datos SQL y NoSQL
-- Algoritmos para programas
-- Desarrollo web frontend y backend con Spring Boot
-- Gestión empresarial
+- Computer networks with Cisco and Ubuntu
+- SQL and NoSQL databases
+- Algorithms for programs
+- Web development frontend and backend with Spring Boot
+- Business management
 
-**Cursos y certificaciones**
+**Courses and certifications**
 
-- Gestión contable
-- Microsoft Excel avanzado
-- Microsoft Word y PowerPoint
+- Accounting management
+- Advanced Microsoft Excel
+- Microsoft Word and PowerPoint
 - English for IT
-- Ciberseguridad
-- Análisis de datos
-- Atención al cliente
-- Python básico
+- Cybersecurity
+- Data analysis
+- Customer service
+- Basic Python
 
 ---
 
-## 🚀 Proyectos
+## 🚀 Projects
 
-| Proyecto | Descripción | Estado |
-| :------: | :---------: | :----: |
-| Próximamente | Próximamente | ⏳ Pendiente |
-| Próximamente | Próximamente | ⏳ Pendiente |
-| Próximamente | Próximamente | ⏳ Pendiente |
+| Project | Description | Status |
+| :-----: | :---------: | :----: |
+| Coming soon | Coming soon | ⏳ Pending |
+| Coming soon | Coming soon | ⏳ Pending |
+| Coming soon | Coming soon | ⏳ Pending |
 
-> Mira todos mis proyectos en el [portafolio](https://danielgomezso.github.io/portafolio/#projects).
+> Check all my projects on my [portfolio](https://danielgomezso.github.io/portafolio/#projects).
 
 ---
 
-## 📊 Estadísticas de GitHub
+## 📊 GitHub Stats
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=danielgomezso&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f2027" alt="Estadísticas" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=danielgomezso&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f2027" alt="Lenguajes" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=danielgomezso&theme=tokyonight&hide_border=true&background=0f2027" alt="Racha" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=danielgomezso&theme=tokyonight&hide_border=true&background=0f2027" alt="GitHub streak" />
 
 </div>
 
 ---
 
-## ⭐ Reseñas
+## ⭐ Reviews
 
-¿Trabajaste conmigo? Me ayudaría mucho tu opinión.
+Did you work with me? Your feedback would help me a lot.
 
-[Dejar una reseña](https://docs.google.com/forms/d/e/1FAIpQLScvoYX9slYvF8GpYzDfddCfWufmL5GLXtafW6mJEUi82Gw7lA/viewform?usp=publish-editor)
+[Leave a review](https://docs.google.com/forms/d/e/1FAIpQLScvoYX9slYvF8GpYzDfddCfWufmL5GLXtafW6mJEUi82Gw7lA/viewform?usp=publish-editor)
 
 ---
 
-## 📫 Contacto
+## 📫 Contact
 
 - 📧 [danielgomez07u@gmail.com](mailto:danielgomez07u@gmail.com)
 - 📱 [+506 6141 5963](https://wa.me/50661415963)
 - 💼 [LinkedIn](https://www.linkedin.com/in/daniel-g%C3%B3mez-solano-5b06773b4/)
-- 🌐 [Portafolio](https://danielgomezso.github.io/portafolio/)
+- 🌐 [Portfolio](https://danielgomezso.github.io/portafolio/)
 
 <div align="center">
 
