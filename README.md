@@ -8,10 +8,21 @@
 
 <br/>
 
-<a href="https://danielgomezso.github.io/portafolio/"><img src="https://img.shields.io/badge/Portfolio-0f2027?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/daniel-g%C3%B3mez-solano-5b06773b4/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:danielgomez07u@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://wa.me/50661415963"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+<a href="https://www.instagram.com/danielgs_x" target="_blank">
+  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="52" height="40" alt="Instagram" />
+</a>
+<a href="mailto:danielgomez07u@gmail.com" target="_blank">
+  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="Gmail" />
+</a>
+<a href="https://www.linkedin.com/in/daniel-g%C3%B3mez-solano-5b06773b4/" target="_blank">
+  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="LinkedIn" />
+</a>
+<a href="https://wa.me/50661415963" target="_blank">
+  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/whatsapp/default.svg" width="52" height="40" alt="WhatsApp" />
+</a>
+<a href="https://danielgomezso.github.io/portafolio/" target="_blank">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/chrome/chrome-original.svg" width="40" height="40" alt="Portfolio" />
+</a>
 
 </div>
 
@@ -108,6 +119,14 @@ I aim to join a dynamic environment where I can contribute my knowledge, optimiz
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=danielgomezso&theme=tokyonight&hide_border=true&background=0f2027" alt="GitHub streak" />
 
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielgomezso/danielgomezso/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielgomezso/danielgomezso/pacman-output/pacman-contribution-graph.svg?game=pacman">
+  <img alt="Pacman contribution graph" src="https://raw.githubusercontent.com/danielgomezso/danielgomezso/pacman-output/pacman-contribution-graph.svg?game=pacman">
+</picture>
+
 </div>
 
 ---
@@ -124,10 +143,15 @@ Did you work with me? Your feedback would help me a lot.
 
 - 📧 [danielgomez07u@gmail.com](mailto:danielgomez07u@gmail.com)
 - 📱 [+506 6141 5963](https://wa.me/50661415963)
+- 📸 [Instagram](https://www.instagram.com/danielgs_x)
 - 💼 [LinkedIn](https://www.linkedin.com/in/daniel-g%C3%B3mez-solano-5b06773b4/)
 - 🌐 [Portfolio](https://danielgomezso.github.io/portafolio/)
 
 <div align="center">
+
+<img src="https://visitor-badge.laobi.icu/badge?page_id=danielgomezso.danielgomezso" alt="Profile views" />
+
+<br/><br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" alt="Footer" />
 
